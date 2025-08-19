@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindComfort - Doctor Consultation</title>
+    <!-- Bootstrap CSS CDN for responsive design -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts for professional typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f5f7fa; /* Light grayish-blue background for calmness */
+            font-family: 'Roboto', 'Open Sans', Arial, sans-serif;
+            color: #333333; /* Dark gray for readability */
+            line-height: 1.6;
+        }
+        .card {
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        }
+        .rounded-circle {
+            width: 80px;
+            height: 80px;
+        }
+        .btn-primary {
+            background-color: #007bff; /* Professional blue */
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+        .btn-primary:active {
+            transform: scale(0.98);
+            box-shadow: 0 2px 6px rgba(0, 123, 255, 0.2);
+        }
+        .concern-card {
+            text-align: center;
+            padding: 20px;
+            background-color: #e3f2fd; /* Light blue for medical theme */
+            border-radius: 10px;
+            transition: background-color 0.3s ease;
+        }
+        .concern-card:hover {
+            background-color: #bbdefb; /* Slightly darker on hover */
+        }
+        .concern-icon {
+            font-size: 40px;
+            color: #0288d1; /* Vibrant blue for icons */
+            transition: color 0.3s ease;
+        }
+        .concern-card:hover .concern-icon {
+            color: #01579b; /* Darker blue on hover */
+        }
+        .doctor-status-online {
+            color: #2e7d32; /* Green for online status */
+        }
+        .doctor-status-offline {
+            color: #d32f2f; /* Red for offline status */
+        }
+        /* Modal for feedback */
+        .modal-content {
+            border-radius: 10px;
+            border: none;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+        /* Chat simulation */
+        #chat-window {
+            height: 400px;
+            overflow-y: scroll;
+            border: 1px solid #ddd;
+            padding: 10px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        /* Check Your Level of Problem Section */
+        .problem-check-card {
+            text-align: center;
+            padding: 20px;
+            background-color: #e8f5e9; /* Light green for health checks */
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .problem-check-card:hover {
+            background-color: #c8e6c9; /* Slightly darker green */
+            transform: translateY(-3px);
+        }
+        .problem-check-card a {
+            text-decoration: none; /* Remove underline from links */
+            color: #333333; /* Match text color */
+        }
+        .problem-check-card a:hover {
+            color: #01579b; /* Darker blue on hover */
+        }
+        /* Logo Styling */
+        .logo-container {
+            text-align: center;
+            padding: 30px 0;
+            background-color: #ffffff; /* White background for logo */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0288d1; /* Matching blue for consistency */
+            margin-top: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Logo Section -->
+<div class="logo-container">
+    <img src="13.png" alt="MindComfort Logo" style="max-width: 300px; height: auto;">
+    <div class="logo-text">WE ARE ALWAYS WITH YOU- HEY DON'T WORRY HM APKE DOST HAI</div>
+</div>
+
+<!-- Home Page (Experts Tab) -->
+<div class="container mt-4 mb-5">
+    <h2 class="mb-4" style="color: #0288d1;">Check Your Level of Problem</h2>
+    <div class="row">
+        <div class="col-12 col-md-4 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-stethoscope concern-icon"></i>
+                <a href="https://ayushpatel25-prog.github.io/mindaccesor/" target="_blank">Take a Quick Assessment</a>
+            </div>
+        </div>
+        <div class="col-12 col-md-4 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-clipboard-check concern-icon"></i>
+                <a href="https://ayushpatel25-prog.github.io/assesment/" target="_blank">View Past Assessments</a>
+            </div>
+        </div>
+        <div class="col-12 col-md-4 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-file-medical concern-icon"></i>
+                <a href="https://example.com/health-report" target="_blank">Health Report Summary</a>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="mb-4 mt-5" style="color: #2e7d32;">Explore by Concern</h2>
+    <div class="row">
+        <div class="col-6 col-md-3 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-robot concern-icon"></i>
+                <a href="https://ayushpatel25-prog.github.io/Aicoach/" target="_blank">AI Coach</a>
+            </div>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-user-md concern-icon"></i>
+                <a href="https://ayushpatel25-prog.github.io/doctorai/" target="_blank">Doctor AI</a>
+            </div>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-users concern-icon"></i>
+                <a href="https://ayushpatel25-prog.github.io/experts/" target="_blank">Experts</a>
+            </div>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <div class="card problem-check-card">
+                <i class="fas fa-book concern-icon"></i>
+                <a href="https://ayushpatel25-prog.github.io/bookoffline/" target="_blank">Book for Offline</a>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="mb-4 mt-5" style="color: #0288d1;">Last Consulted Doctor</h2>
+    <div class="card p-3" style="background-color: #e3f2fd;">
+        <div class="d-flex align-items-center">
+            <img src="18.jpg" class="rounded-circle me-3" alt="Doctor Photo">
+            <div>
+                <h5>Dr. John Doe</h5>
+                <p>10 years experience | 4.5 ⭐ | Dermatologist | English, Spanish</p>
+                <p class="doctor-status-online">Online</p>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="mb-4 mt-5" style="color: #2e7d32;">Online Experts</h2>
+    <div class="list-group">
+        <a href="#doctor-profile" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" style="background-color: #e8f5e9;">
+            <div class="d-flex align-items-center">
+                <img src="17.jpg" class="rounded-circle me-3" alt="Doctor">
+                <div>
+                    <h6>Dr. Jane Smith</h6>
+                    <span class="badge bg-primary rounded-pill">General Physician</span>
+                    <span class="badge bg-secondary rounded-pill">Psychiatrist</span>
+                </div>
+            </div>
+            <i class="fas fa-chevron-right"></i>
+        </a>
+        <!-- More doctors... -->
+    </div>
+</div>
+
+<!-- Doctor Profile Page (Linked as a section for demo) -->
+<div id="doctor-profile" class="container mt-4 mb-5" style="display:none;">
+    <div class="card p-4" style="background-color: #e3f2fd;">
+        <div class="text-center">
+            <img src="17.jpg" class="rounded-circle mb-3" alt="Doctor Photo">
+            <h4>Dr. Jane Smith</h4>
+            <p>MBBS, MD | 15 years experience | English, French</p>
+            <p class="doctor-status-online">Online</p>
+            <p>Fees: $2 per minute</p>
+            <button class="btn btn-primary">Consult Now</button>
+            <button class="btn btn-outline-primary ms-2">Notify Me</button>
+        </div>
+        <h5 class="mt-4" style="color: #0288d1;">Patient Reviews & Ratings</h5>
+        <div class="list-group">
+            <div class="list-group-item" style="background-color: #e8f5e9;">
+                <div class="d-flex justify-content-between">
+                    <span>Great experience!</span>
+                    <span>4.8 ⭐</span>
+                </div>
+                <p>Patient comment here...</p>
+            </div>
+            <!-- More reviews... -->
+        </div>
+    </div>
+</div>
+
+<!-- Consultation System (Mock Chat/Audio/Video) -->
+<div id="consultation" class="container mt-4 mb-5" style="display:none;">
+    <h2 style="color: #0288d1;">Consultation</h2>
